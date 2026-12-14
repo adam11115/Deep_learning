@@ -1,0 +1,2 @@
+Seuil,TN,FP,FN,TP,Accuracy,Error Rate,Precision,Recall (TPR),Specificity,FPR,F1,ROC AUC,Average Precision,Prévalence
+0.22,5569,420,407,386,0.8781,0.1219,0.4789,0.4868,0.9299,0.0701,0.4828,0.7811,0.4296,0.1169
